@@ -136,7 +136,7 @@ function App() {
               </select>
             </div>
           </div>
-          <FinancialOverview report={report} categories={state.categories} balances={balances} anchor={anchor} />
+          <FinancialOverview report={report} categories={state.categories} balances={balances} anchor={anchor} trackedConcepts={state.trackedConcepts} />
         </section>
         <section className="section" id="planning">
           <div className="sectionhead">
@@ -191,7 +191,7 @@ function App() {
           first={canSetFirst ? first : undefined} onSave={applySettings} onClose={() => setSettingsOpen(false)} />
       )}
       {editor && (
-        <MovementDialog editor={editor} periods={state.periods} categories={state.categories} onClose={() => setEditor(null)}
+        <MovementDialog editor={editor} periods={state.periods} categories={state.categories} trackedConcepts={state.trackedConcepts} onClose={() => setEditor(null)}
           onSave={finance.saveMovement} onDelete={finance.deleteMovement} />
       )}
     </div>

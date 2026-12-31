@@ -1474,3 +1474,55 @@ button.delete-primary:hover:not(:disabled) {
 .period-dialog .fields select {
   width:100%
 }
+
+
+.movement-dialog {
+  width:min(520px,calc(100% - 24px));
+  max-height:calc(100dvh - 24px);
+  overflow:auto;
+  box-sizing:border-box
+}
+.movement-dialog .fields label.track-expense {
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  align-items:start;
+  gap:12px;
+  padding:13px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  background:#f2f8f6;
+  cursor:pointer
+}
+.movement-dialog .track-expense input {
+  width:18px;
+  height:18px;
+  margin:1px 0 0;
+  padding:0;
+  accent-color:#16836d;
+  cursor:pointer
+}
+.track-expense strong {
+  display:block;
+  color:var(--ink);
+  font-weight:600;
+  font-size:13px
+}
+.track-expense small {
+  display:block;
+  margin-top:4px;
+  font-size:12px;
+  line-height:1.45;
+  color:var(--muted);
+  overflow-wrap:anywhere
+}
+@media(max-width:480px) {
+  .movement-dialog {
+    padding:16px
+  }
+  .movement-dialog .twocol {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .movement-dialog .dialogactions {
+    flex-wrap:wrap
+  }
+}
